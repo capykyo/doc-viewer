@@ -26,6 +26,23 @@ DOC_ROOT=../discuss pnpm dev
 
 Open http://localhost:5174
 
+## Generate indices
+
+Regenerate MOC index files from frontmatter in the content repo:
+
+```bash
+pnpm generate-indices -- --root ../discuss
+```
+
+Writes (with auto-generated banner):
+
+- `indices/by-mode.md`
+- `indices/by-project.md`
+- `indices/by-topic.md`
+- `adr/README.md`
+
+Project/topic descriptions are read from `indices/README.md` registry tables.
+
 ## Features (MVP)
 
 - `/` — document list with mode / project / topic filters
