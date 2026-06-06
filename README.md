@@ -28,20 +28,15 @@ Open http://localhost:5174
 
 ## Generate indices
 
-Regenerate MOC index files from frontmatter in the content repo:
+Regenerate `adr/README.md` from frontmatter in the content repo:
 
 ```bash
 pnpm generate-indices -- --root ../discuss
 ```
 
-Writes (with auto-generated banner):
+Multi-dimensional browsing (by project / topic / mode) is provided by doc-viewer, not static files in `indices/`.
 
-- `indices/by-mode.md`
-- `indices/by-project.md`
-- `indices/by-topic.md`
-- `adr/README.md`
-
-Project/topic descriptions are read from `indices/README.md` registry tables.
+Classification registry (`projects` / `topics` slugs) remains in `indices/README.md` — edit manually.
 
 ## Features (MVP)
 
