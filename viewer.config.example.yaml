@@ -1,0 +1,15 @@
+# Optional content-root config (place in the Markdown repo root)
+
+include:
+  - adr/**/*.md
+  - discussions/**/*.md
+  - notes/**/*.md
+exclude:
+  - "**/README.md"
+  - "indices/**"
+
+# Optional frontmatter field mapping for other repos
+# fields:
+#   id: id
+#   projects: projects
+#   topics: topics
